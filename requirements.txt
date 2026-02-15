@@ -1,0 +1,12 @@
+numpy
+scipy
+pandas
+scikit-learn
+xgboost
+mne
+librosa
+pyprep
+tensorflow
+torch
+tensorpac
+matplotlib
